@@ -24,7 +24,7 @@ export const profile = {
 export type Social = { label: string; href: string; kind: "linkedin" | "github" | "email" };
 /** Add a GitHub entry here once the profile exists: { label: "GitHub", href: "...", kind: "github" } */
 export const socials: Social[] = [
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/dayanand-kale-3862332/", kind: "linkedin" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/dayanand-kale-38623322/", kind: "linkedin" },
 ];
 
 export const highlights = [
