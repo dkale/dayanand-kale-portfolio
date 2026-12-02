@@ -48,7 +48,7 @@ Hands-on software engineer with 15+ years of experience across full-stack develo
 **Primary contact email:** dkale86@gmail.com
 
 **LinkedIn:**
-https://www.linkedin.com/in/dayanand-kale-3862332
+https://www.linkedin.com/in/dayanand-kale-3862332/
 
 **GitHub:** Not available yet. Do not display a non-functional GitHub link. Make it easy to add later.
 
